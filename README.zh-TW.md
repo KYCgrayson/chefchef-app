@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://www.chefchef.app">網站</a> ·
-  <a href="https://apps.apple.com/app/chefchef-ai-cooking-help/id6738030937">App Store</a> ·
+  <a href="https://apps.apple.com/us/app/chefchef-ai-cooking-assistant/id6754978898">App Store</a> ·
   <a href="https://play.google.com/store/apps/details?id=com.chefchef.mobile">Google Play</a>
 </p>
 
@@ -178,7 +178,7 @@ ChefChef 是一個共享商業邏輯的跨平台應用程式：
 | 資源 | 網址 |
 |------|------|
 | 🌐 網站 | [www.chefchef.app](https://www.chefchef.app) |
-| 📱 iOS App | [App Store](https://apps.apple.com/app/chefchef-ai-cooking-help/id6738030937) |
+| 📱 iOS App | [App Store](https://apps.apple.com/us/app/chefchef-ai-cooking-assistant/id6754978898) |
 | 🤖 Android App | [Google Play](https://play.google.com/store/apps/details?id=com.chefchef.mobile) |
 | 🐛 回報 Bug | [GitHub Issues](https://github.com/KYCgrayson/chefchef-app/issues) |
 
