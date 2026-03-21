@@ -58,6 +58,10 @@ Paste a YouTube link → get structured steps → cook with voice control.
   <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube Creators - Browse popular cooking channels" width="220" />
 </p>
 
+<p align="center">
+  <img src="assets/demo.gif" alt="ChefChef Demo - Turn YouTube cooking videos into hands-free recipes" width="300" />
+</p>
+
 ## Features
 
 ### 🎬 Video → Structured Recipe Steps

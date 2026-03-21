@@ -58,6 +58,10 @@ YouTube 是為了**看**而設計的，不是為了**做菜**。
   <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube 創作者 - 熱門料理頻道" width="220" />
 </p>
 
+<p align="center">
+  <img src="assets/demo.gif" alt="ChefChef 示範 - 把 YouTube 料理影片變成免手持食譜" width="300" />
+</p>
+
 ## 主要功能
 
 ### 🎬 影片 → 結構化食譜步驟
