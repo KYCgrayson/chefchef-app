@@ -103,11 +103,10 @@ The mobile app is where the magic happens — optimized for kitchen use:
 | Layer | Technology |
 |-------|-----------|
 | **Web** | Next.js 15, React 19, TypeScript, Tailwind CSS |
-| **Mobile** | React Native (Expo SDK 54), Hermes Engine |
-| **Backend** | Supabase (PostgreSQL + Auth + Realtime + Storage) |
-| **AI** | Google Gemini (recipe analysis), Azure Speech (voice) |
-| **Search** | Vector embeddings (pgvector) + keyword search |
-| **Analytics** | Mixpanel, PostHog, Sentry |
+| **Mobile** | React Native (Expo SDK 54) |
+| **Backend** | Supabase (PostgreSQL + Auth) |
+| **AI / LLM** | Qwen (Alibaba), DeepSeek, GLM-4 (Zhipu AI), Moonshot (Kimi), OpenAI GPT, Claude (Anthropic), Gemini, Mistral |
+| **Speech & NLP** | Azure AI Speech, OpenAI Whisper, Google Cloud Speech-to-Text |
 | **Deployment** | Vercel (web), EAS Build (mobile) |
 | **i18n** | 5 languages, fully localized UI + content |
 
@@ -131,74 +130,40 @@ ChefChef is a cross-platform application with shared business logic:
 │            ┌────────▼────────┐                    │
 │            │  Shared Module  │                    │
 │            │  (@shared/)     │                    │
-│            │  Types, Utils,  │                    │
-│            │  Services       │                    │
 │            └────────┬────────┘                    │
 └─────────────────────┼────────────────────────────┘
                       │
          ┌────────────▼────────────┐
          │      Supabase           │
          │  PostgreSQL + Auth      │
-         │  + Edge Functions       │
-         │  + Vector Search        │
          └────────────┬────────────┘
                       │
          ┌────────────▼────────────┐
-         │     AI Services         │
-         │  Google Gemini (recipe) │
-         │  Azure Speech (voice)   │
-         │  pgvector (search)      │
+         │   AI Orchestration      │
+         │                         │
+         │  ┌───────────────────┐  │
+         │  │  LLM Router       │  │
+         │  │  (Multi-Provider) │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │ Qwen · DeepSeek   │  │
+         │  │ GLM-4 · Moonshot  │  │
+         │  │ GPT · Claude      │  │
+         │  │ Gemini · Mistral  │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │  Speech Engine    │  │
+         │  │  Azure · Whisper  │  │
+         │  │  Cloud STT        │  │
+         │  └───────────────────┘  │
          └─────────────────────────┘
-```
-
-### Shared Modules (`@shared/`)
-
-Code shared between web and mobile — edit once, both platforms update:
-
-- **Types** — `Recipe`, `UserProfile`, `Comment`, `Favorite`
-- **Utils** — Language mapping, cooking time formatting, difficulty colors
-- **Services** — API client, auth helpers, favorites, analytics
-- **Hooks** — Step auto-follow, shared UI logic
-- **Constants** — Cooking voice commands, supported languages
-
-## Repository Structure
-
-```
-chefchef/
-├── src/                    # Next.js web application
-│   ├── app/                # App Router pages & API routes
-│   │   ├── [locale]/       # Localized pages (5 languages)
-│   │   └── api/            # Backend API endpoints
-│   ├── components/         # React components
-│   ├── services/           # Core business logic
-│   ├── locales/            # i18n translation strings
-│   └── lib/                # Supabase clients & utilities
-├── mobile/                 # React Native (Expo) app
-│   ├── app/                # Expo Router screens
-│   ├── components/         # Native UI components
-│   ├── services/           # Native services (voice, payments)
-│   └── locales/            # Mobile i18n strings
-├── shared/                 # Cross-platform shared code
-│   ├── types/              # TypeScript interfaces
-│   ├── utils/              # Utility functions
-│   ├── services/           # Shared API services
-│   └── hooks/              # Shared React hooks
-└── supabase/               # Database migrations & seeds
 ```
 
 ## What's Open Source
 
-This repository contains the **frontend UI, shared modules, and localization** for ChefChef:
-
-| Open Source | Private |
-|------------|---------|
-| UI components (web + mobile) | AI recipe analysis engine |
-| Shared types & utilities | Search ranking algorithms |
-| i18n translation strings | AI prompts & models |
-| Language mapping utilities | API route implementations |
-| Contributing guidelines | Database migrations |
-
-We believe in open source for the parts that benefit the community, while keeping our core AI capabilities proprietary.
+This repository contains selected **UI components and localization files** from ChefChef. Our AI engine, backend services, and core infrastructure remain proprietary.
 
 ## Contributing
 

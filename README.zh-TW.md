@@ -102,11 +102,10 @@ ChefChef 知道你在哪一步，給你符合上下文的回答 — 就像有個
 | 層級 | 技術 |
 |------|------|
 | **網頁** | Next.js 15, React 19, TypeScript, Tailwind CSS |
-| **行動** | React Native (Expo SDK 54), Hermes Engine |
-| **後端** | Supabase (PostgreSQL + Auth + Realtime + Storage) |
-| **AI** | Google Gemini（食譜分析）、Azure Speech（語音） |
-| **搜尋** | 向量嵌入 (pgvector) + 關鍵字搜尋 |
-| **分析** | Mixpanel, PostHog, Sentry |
+| **行動** | React Native (Expo SDK 54) |
+| **後端** | Supabase (PostgreSQL + Auth) |
+| **AI / LLM** | Qwen (Alibaba)、DeepSeek、GLM-4 (智譜 AI)、Moonshot (Kimi)、OpenAI GPT、Claude (Anthropic)、Gemini、Mistral |
+| **語音 & NLP** | Azure AI Speech、OpenAI Whisper、Google Cloud Speech-to-Text |
 | **部署** | Vercel（網頁）、EAS Build（行動） |
 | **i18n** | 5 種語言，完整在地化 UI + 內容 |
 
@@ -130,37 +129,40 @@ ChefChef 是一個共享商業邏輯的跨平台應用程式：
 │            ┌────────▼────────┐                    │
 │            │   共用模組      │                    │
 │            │  (@shared/)     │                    │
-│            │  型別、工具、   │                    │
-│            │  服務           │                    │
 │            └────────┬────────┘                    │
 └─────────────────────┼────────────────────────────┘
                       │
          ┌────────────▼────────────┐
          │      Supabase           │
          │  PostgreSQL + Auth      │
-         │  + Edge Functions       │
-         │  + 向量搜尋              │
          └────────────┬────────────┘
                       │
          ┌────────────▼────────────┐
-         │     AI 服務              │
-         │  Google Gemini (食譜)   │
-         │  Azure Speech (語音)    │
-         │  pgvector (搜尋)        │
+         │   AI 編排引擎            │
+         │                         │
+         │  ┌───────────────────┐  │
+         │  │  LLM 路由器       │  │
+         │  │  (多模型供應商)    │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │ Qwen · DeepSeek   │  │
+         │  │ GLM-4 · Moonshot  │  │
+         │  │ GPT · Claude      │  │
+         │  │ Gemini · Mistral  │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │  語音引擎          │  │
+         │  │  Azure · Whisper  │  │
+         │  │  Cloud STT        │  │
+         │  └───────────────────┘  │
          └─────────────────────────┘
 ```
 
 ## 開源範圍
 
-本 repo 包含 ChefChef 的**前端 UI、共用模組和在地化**：
-
-| 開源 | 私有 |
-|------|------|
-| UI 元件（網頁 + 行動） | AI 食譜分析引擎 |
-| 共用型別 & 工具 | 搜尋排名演算法 |
-| i18n 翻譯字串 | AI 提示詞 & 模型 |
-| 語言對應工具 | API 路由實作 |
-| 貢獻指南 | 資料庫遷移 |
+本 repo 包含 ChefChef 的 **UI 元件和在地化檔案**。AI 引擎、後端服務和核心基礎設施為專有技術。
 
 ## 貢獻
 

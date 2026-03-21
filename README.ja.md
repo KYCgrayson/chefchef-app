@@ -102,11 +102,10 @@ ChefChefは今どのステップにいるかを把握し、文脈に合った回
 | レイヤー | 技術 |
 |---------|------|
 | **ウェブ** | Next.js 15, React 19, TypeScript, Tailwind CSS |
-| **モバイル** | React Native (Expo SDK 54), Hermes Engine |
-| **バックエンド** | Supabase (PostgreSQL + Auth + Realtime + Storage) |
-| **AI** | Google Gemini（レシピ分析）, Azure Speech（音声） |
-| **検索** | ベクトル埋め込み (pgvector) + キーワード検索 |
-| **分析** | Mixpanel, PostHog, Sentry |
+| **モバイル** | React Native (Expo SDK 54) |
+| **バックエンド** | Supabase (PostgreSQL + Auth) |
+| **AI / LLM** | Qwen (Alibaba), DeepSeek, GLM-4 (Zhipu AI), Moonshot (Kimi), OpenAI GPT, Claude (Anthropic), Gemini, Mistral |
+| **音声 & NLP** | Azure AI Speech, OpenAI Whisper, Google Cloud Speech-to-Text |
 | **デプロイ** | Vercel（ウェブ）, EAS Build（モバイル） |
 | **i18n** | 5言語、完全ローカライズされたUI+コンテンツ |
 
@@ -130,37 +129,40 @@ ChefChefは共有ビジネスロジックを持つクロスプラットフォー
 │            ┌────────▼────────┐                    │
 │            │  共有モジュール  │                    │
 │            │  (@shared/)     │                    │
-│            │  型、ユーティリ │                    │
-│            │  ティ、サービス │                    │
 │            └────────┬────────┘                    │
 └─────────────────────┼────────────────────────────┘
                       │
          ┌────────────▼────────────┐
          │      Supabase           │
          │  PostgreSQL + Auth      │
-         │  + Edge Functions       │
-         │  + ベクトル検索          │
          └────────────┬────────────┘
                       │
          ┌────────────▼────────────┐
-         │     AIサービス           │
-         │  Google Gemini (レシピ)  │
-         │  Azure Speech (音声)    │
-         │  pgvector (検索)        │
+         │   AIオーケストレーション  │
+         │                         │
+         │  ┌───────────────────┐  │
+         │  │  LLMルーター       │  │
+         │  │  (マルチプロバイダ) │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │ Qwen · DeepSeek   │  │
+         │  │ GLM-4 · Moonshot  │  │
+         │  │ GPT · Claude      │  │
+         │  │ Gemini · Mistral  │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │  音声エンジン      │  │
+         │  │  Azure · Whisper  │  │
+         │  │  Cloud STT        │  │
+         │  └───────────────────┘  │
          └─────────────────────────┘
 ```
 
 ## オープンソースの範囲
 
-このリポジトリには、ChefChefの**フロントエンドUI、共有モジュール、ローカリゼーション**が含まれています：
-
-| オープンソース | プライベート |
-|-------------|-----------|
-| UIコンポーネント（ウェブ＋モバイル） | AIレシピ分析エンジン |
-| 共有型＆ユーティリティ | 検索ランキングアルゴリズム |
-| i18n翻訳文字列 | AIプロンプト＆モデル |
-| 言語マッピングユーティリティ | APIルート実装 |
-| コントリビューションガイドライン | データベースマイグレーション |
+このリポジトリには、ChefChefの**UIコンポーネントとローカリゼーションファイル**が含まれています。AIエンジン、バックエンドサービス、コアインフラは独自技術です。
 
 ## コントリビューション
 

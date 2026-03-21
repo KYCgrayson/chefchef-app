@@ -102,11 +102,10 @@ ChefChef 知道你在哪一步，给你符合上下文的回答 — 就像有个
 | 层级 | 技术 |
 |------|------|
 | **网页** | Next.js 15, React 19, TypeScript, Tailwind CSS |
-| **移动** | React Native (Expo SDK 54), Hermes Engine |
-| **后端** | Supabase (PostgreSQL + Auth + Realtime + Storage) |
-| **AI** | Google Gemini（食谱分析）、Azure Speech（语音） |
-| **搜索** | 向量嵌入 (pgvector) + 关键词搜索 |
-| **分析** | Mixpanel, PostHog, Sentry |
+| **移动** | React Native (Expo SDK 54) |
+| **后端** | Supabase (PostgreSQL + Auth) |
+| **AI / LLM** | Qwen (Alibaba)、DeepSeek、GLM-4 (智谱 AI)、Moonshot (Kimi)、OpenAI GPT、Claude (Anthropic)、Gemini、Mistral |
+| **语音 & NLP** | Azure AI Speech、OpenAI Whisper、Google Cloud Speech-to-Text |
 | **部署** | Vercel（网页）、EAS Build（移动） |
 | **i18n** | 5 种语言，完整本地化 UI + 内容 |
 
@@ -130,37 +129,40 @@ ChefChef 是一个共享业务逻辑的跨平台应用程序：
 │            ┌────────▼────────┐                    │
 │            │   共享模块      │                    │
 │            │  (@shared/)     │                    │
-│            │  类型、工具、   │                    │
-│            │  服务           │                    │
 │            └────────┬────────┘                    │
 └─────────────────────┼────────────────────────────┘
                       │
          ┌────────────▼────────────┐
          │      Supabase           │
          │  PostgreSQL + Auth      │
-         │  + Edge Functions       │
-         │  + 向量搜索              │
          └────────────┬────────────┘
                       │
          ┌────────────▼────────────┐
-         │     AI 服务              │
-         │  Google Gemini (食谱)   │
-         │  Azure Speech (语音)    │
-         │  pgvector (搜索)        │
+         │   AI 编排引擎            │
+         │                         │
+         │  ┌───────────────────┐  │
+         │  │  LLM 路由器       │  │
+         │  │  (多模型供应商)    │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │ Qwen · DeepSeek   │  │
+         │  │ GLM-4 · Moonshot  │  │
+         │  │ GPT · Claude      │  │
+         │  │ Gemini · Mistral  │  │
+         │  └────────┬──────────┘  │
+         │           │             │
+         │  ┌────────▼──────────┐  │
+         │  │  语音引擎          │  │
+         │  │  Azure · Whisper  │  │
+         │  │  Cloud STT        │  │
+         │  └───────────────────┘  │
          └─────────────────────────┘
 ```
 
 ## 开源范围
 
-本仓库包含 ChefChef 的**前端 UI、共享模块和本地化**：
-
-| 开源 | 私有 |
-|------|------|
-| UI 组件（网页 + 移动） | AI 食谱分析引擎 |
-| 共享类型 & 工具 | 搜索排名算法 |
-| i18n 翻译字符串 | AI 提示词 & 模型 |
-| 语言映射工具 | API 路由实现 |
-| 贡献指南 | 数据库迁移 |
+本仓库包含 ChefChef 的 **UI 组件和本地化文件**。AI 引擎、后端服务和核心基础设施为专有技术。
 
 ## 贡献
 
