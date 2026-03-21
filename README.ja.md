@@ -51,7 +51,12 @@ YouTubeは**観る**ために作られています。**料理する**ためで�
 
 YouTubeリンクを貼り付け → 構造化されたステップを取得 → 音声で操作しながら料理。
 
-<!-- TODO: 製品スクリーンショットを追加 -->
+<p align="center">
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe2-stop-rewinding.png" alt="もう巻き戻し不要 - AIがYouTubeをステップごとのレシピに" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe3-recipe-voice-QA.png" alt="音声Q&A - 料理中に何でも質問" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe4-recipe-translation.png" alt="翻訳 - 外国語の動画もあなたの言語で" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTubeクリエイター - 人気料理チャンネル" width="220" />
+</p>
 
 ## 主な機能
 

@@ -51,8 +51,12 @@ YouTube is built for **watching**. Not for **cooking**.
 
 Paste a YouTube link → get structured steps → cook with voice control.
 
-<!-- TODO: Add product screenshot or GIF here -->
-<!-- <p align="center"><img src="assets/screenshot-hero.png" alt="ChefChef in action" width="800" /></p> -->
+<p align="center">
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe2-stop-rewinding.png" alt="Stop Rewinding - AI turns YouTube into step by step recipes" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe3-recipe-voice-QA.png" alt="Voice Q&A - Ask any question while cooking" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe4-recipe-translation.png" alt="Translation - Cook any foreign video in your language" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube Creators - Browse popular cooking channels" width="220" />
+</p>
 
 ## Features
 

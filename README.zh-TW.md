@@ -51,7 +51,12 @@ YouTube 是為了**看**而設計的，不是為了**做菜**。
 
 貼上 YouTube 連結 → 取得結構化步驟 → 用語音控制邊做菜。
 
-<!-- TODO: 新增產品截圖 -->
+<p align="center">
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe2-stop-rewinding.png" alt="不用再倒帶 - AI 把 YouTube 變成逐步食譜" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe3-recipe-voice-QA.png" alt="語音問答 - 做菜中隨時發問" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe4-recipe-translation.png" alt="翻譯 - 外語影片變成你的語言" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube 創作者 - 熱門料理頻道" width="220" />
+</p>
 
 ## 主要功能
 
