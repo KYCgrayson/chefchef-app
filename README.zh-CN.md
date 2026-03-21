@@ -52,10 +52,10 @@ YouTube 是为了**看**而设计的，不是为了**做菜**。
 粘贴 YouTube 链接 → 获取结构化步骤 → 用语音控制边做菜。
 
 <p align="center">
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe2-stop-rewinding.png" alt="不用再倒带 - AI 把 YouTube 变成逐步食谱" width="220" />
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe3-recipe-voice-QA.png" alt="语音问答 - 做菜中随时提问" width="220" />
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe4-recipe-translation.png" alt="翻译 - 外语视频变成你的语言" width="220" />
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube 创作者 - 热门烹饪频道" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe2-stop-rewinding.png" alt="不用再倒带 - AI 把 YouTube 变成逐步食谱" width="180" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe3-recipe-voice-QA.png" alt="语音问答 - 做菜中随时提问" width="180" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe4-recipe-translation.png" alt="翻译 - 外语视频变成你的语言" width="180" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube 创作者 - 热门烹饪频道" width="180" />
 </p>
 
 <p align="center">

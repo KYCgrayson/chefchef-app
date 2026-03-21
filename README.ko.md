@@ -52,10 +52,10 @@ YouTube는 **보기** 위해 만들어졌습니다. **요리하기** 위해서�
 YouTube 링크 붙여넣기 → 구조화된 단계 받기 → 음성으로 제어하며 요리하기.
 
 <p align="center">
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe2-stop-rewinding.png" alt="되감기 그만 - AI가 YouTube를 단계별 레시피로" width="220" />
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe3-recipe-voice-QA.png" alt="음성 Q&A - 요리 중 질문하기" width="220" />
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe4-recipe-translation.png" alt="번역 - 외국어 영상을 당신의 언어로" width="220" />
-  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube 크리에이터 - 인기 요리 채널" width="220" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe2-stop-rewinding.png" alt="되감기 그만 - AI가 YouTube를 단계별 레시피로" width="180" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe3-recipe-voice-QA.png" alt="음성 Q&A - 요리 중 질문하기" width="180" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe4-recipe-translation.png" alt="번역 - 외국어 영상을 당신의 언어로" width="180" />
+  <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube 크리에이터 - 인기 요리 채널" width="180" />
 </p>
 
 <p align="center">
