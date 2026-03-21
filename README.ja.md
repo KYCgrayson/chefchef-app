@@ -58,10 +58,6 @@ YouTubeリンクを貼り付け → 構造化されたステップを取得 → 
   <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTubeクリエイター - 人気料理チャンネル" width="180" />
 </p>
 
-<p align="center">
-  <img src="assets/demo.gif" alt="ChefChefデモ - YouTube料理動画をハンズフリーレシピに" width="300" />
-</p>
-
 ## 主な機能
 
 ### 🎬 動画 → 構造化レシピステップ

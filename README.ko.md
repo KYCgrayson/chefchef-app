@@ -58,10 +58,6 @@ YouTube 링크 붙여넣기 → 구조화된 단계 받기 → 음성으로 제�
   <img src="assets/ChefChef-AI-cooking-assistant-turn-youtube-to-recipe5-youtube-creators.png" alt="YouTube 크리에이터 - 인기 요리 채널" width="180" />
 </p>
 
-<p align="center">
-  <img src="assets/demo.gif" alt="ChefChef 데모 - YouTube 요리 영상을 핸즈프리 레시피로" width="300" />
-</p>
-
 ## 주요 기능
 
 ### 🎬 영상 → 구조화된 레시피 단계
